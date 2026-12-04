@@ -38,10 +38,10 @@
   "duration": "28 hours",
   "url": "https://sunbeaminfo.in/courses/precat-aptitudesection-a",
   "summary": "A 28-hour intensive Pre-CAT Aptitude Batch designed to build strong fundamentals in Quantitative Aptitude, Reasoning, English, and Computer Concepts—helping students boost problem-solving speed and accuracy for competitive exams.",
-  "fees": "₹3,000",
-  "next_batch": "28 Oct 2026",
-  "mode": "online",
-  "upcoming_batches": 5
+  "fees": "₹3,500",
+  "next_batch": "02 Dec 2026",
+  "mode": "offline",
+  "upcoming_batches": 2
  },
  {
   "name": "PreCAT-Section-B",
@@ -49,10 +49,10 @@
   "duration": "100 hours",
   "url": "https://sunbeaminfo.in/courses/precat-section-b",
   "summary": "Section B Preparation Course is a comprehensive program designed to build strong fundamentals in C Programming, Data Structures,Object-Oriented Concepts, Operating Systems,Networking,Big Data and Artificial Intelligence.\nThe course focuses ",
-  "fees": "₹16,100",
-  "next_batch": "30 Oct 2026",
+  "fees": "₹7,000",
+  "next_batch": "30 Nov 2026",
   "mode": "offline",
-  "upcoming_batches": 3
+  "upcoming_batches": 1
  },
  {
   "name": "ARM Microcontroller Internship",
