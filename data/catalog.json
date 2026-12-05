@@ -16,10 +16,10 @@
   "duration": "80 hours",
   "url": "https://sunbeaminfo.in/courses/precat-crash-coursepreparatory-course-for-entrance-exam",
   "summary": "",
-  "fees": "₹10,500",
+  "fees": "₹9,200",
   "next_batch": "20 Nov 2026",
-  "mode": "offline",
-  "upcoming_batches": 3
+  "mode": "online",
+  "upcoming_batches": 1
  },
  {
   "name": "PreCAT-(Section A + B)",
@@ -49,10 +49,10 @@
   "duration": "100 hours",
   "url": "https://sunbeaminfo.in/courses/precat-section-b",
   "summary": "Section B Preparation Course is a comprehensive program designed to build strong fundamentals in C Programming, Data Structures,Object-Oriented Concepts, Operating Systems,Networking,Big Data and Artificial Intelligence.\nThe course focuses ",
-  "fees": "₹7,000",
-  "next_batch": "30 Nov 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "ARM Microcontroller Internship",
