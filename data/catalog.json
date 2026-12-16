@@ -5,10 +5,10 @@
   "duration": "30 hours",
   "url": "https://sunbeaminfo.in/courses/mastering-mcq-for-c-cat-and-mnc-interviews",
   "summary": "A 30-hour intensive MCQ-based preparation program for C-DAC CAT, focused on solving exam-level questions with detailed explanations to boost accuracy, speed, and conceptual clarity.",
-  "fees": "₹3,000",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "PreCAT Crash Course(Preparatory Course for Entrance Exam)",
@@ -16,10 +16,10 @@
   "duration": "80 hours",
   "url": "https://sunbeaminfo.in/courses/precat-crash-coursepreparatory-course-for-entrance-exam",
   "summary": "",
-  "fees": "₹9,200",
-  "next_batch": "20 Nov 2026",
-  "mode": "online",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "PreCAT-(Section A + B)",
@@ -38,10 +38,10 @@
   "duration": "28 hours",
   "url": "https://sunbeaminfo.in/courses/precat-aptitudesection-a",
   "summary": "A 28-hour intensive Pre-CAT Aptitude Batch designed to build strong fundamentals in Quantitative Aptitude, Reasoning, English, and Computer Concepts—helping students boost problem-solving speed and accuracy for competitive exams.",
-  "fees": "₹3,500",
-  "next_batch": "02 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 2
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "PreCAT-Section-B",
@@ -60,10 +60,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/arm-microcontroller-internship",
   "summary": "Internship developing embedded firmware for ARM Cortex-M microcontrollers with communication protocols at Hinjawadi campus.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "C Programming Internship",
@@ -71,10 +71,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/c-programming-internship",
   "summary": "Internship building system applications with GUI using C, structs, File I/O at Hinjawadi and Market Yard campuses.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Core Java Internship",
@@ -82,10 +82,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/core-java-internship",
   "summary": "Internship building desktop applications with GUI using Java, Collections, File I/O at Hinjawadi, Market Yard, and Karad campuses.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 2
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Cybersecurity Internship",
@@ -93,10 +93,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/cybersecurity-internship",
   "summary": "Internship building secure IT infrastructure covering network services, firewalls, certificates, and intrusion detection at Hinjawadi campus.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Generative AI Internship",
@@ -104,10 +104,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/generative-ai-internship",
   "summary": "Hands-on internship creating intelligent LLM applications using Python, LangChain, Ollama, and Streamlit at Sunbeam Hinjawadi campus.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Internet of Things Internship",
@@ -115,10 +115,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/internet-of-things-internship",
   "summary": "IoT Application Development using Embedded devices and Cloud services",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "MERN Internship",
@@ -126,10 +126,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/mern-internship",
   "summary": "Internship program building web applications with Node.js, Express REST services, jQuery, and advanced SQL at Hinjawadi and Karad campuses.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 2
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Machine Learning Internship(Data Science)",
@@ -137,10 +137,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/machine-learning-internshipdata-science",
   "summary": "Internship exploring and visualizing data and building ML models using Python, advanced ML techniques, Power BI, and Flask at Hinjawadi campus.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Python Web Development Internship",
@@ -148,10 +148,10 @@
   "duration": "1 months",
   "url": "https://sunbeaminfo.in/courses/python-web-development-internship",
   "summary": "Internship building Flask-based web applications with REST services and database connectivity at Hinjawadi campus.",
-  "fees": "₹4,100",
-  "next_batch": "14 Dec 2026",
-  "mode": "offline",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "PG Certificate Programme in Advanced Computing (PGCP-AC)",
