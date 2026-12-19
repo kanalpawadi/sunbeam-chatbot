@@ -313,10 +313,10 @@
   "duration": "60 hours",
   "url": "https://sunbeaminfo.in/courses/modern-c",
   "summary": "Learn Modern C++ from C++11 to C++23 with hands-on examples. This course covers modern language features, OOP, move semantics, templates, lambdas, smart pointers, STL, concurrency, filesystem, coroutines, and modules to help you write effic",
-  "fees": "₹12,900",
-  "next_batch": "21 Oct 2026",
-  "mode": "online",
-  "upcoming_batches": 1
+  "fees": "",
+  "next_batch": "",
+  "mode": "",
+  "upcoming_batches": 0
  },
  {
   "name": "Python Development",
