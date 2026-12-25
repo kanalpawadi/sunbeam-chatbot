@@ -247,10 +247,10 @@
   "duration": "30 hours",
   "url": "https://sunbeaminfo.in/courses/aptitude",
   "summary": "A 30-hour aptitude preparation course covering quantitative skills, reasoning, and English for competitive exams and campus placements.",
-  "fees": "",
-  "next_batch": "",
-  "mode": "",
-  "upcoming_batches": 0
+  "fees": "₹4,444",
+  "next_batch": "01 Feb 2027",
+  "mode": "online",
+  "upcoming_batches": 1
  },
  {
   "name": "C++",
@@ -258,10 +258,10 @@
   "duration": "60 hours",
   "url": "https://sunbeaminfo.in/courses/c",
   "summary": "A 60-hour course on classic C++ teaching OOP concepts, STL, Advanced features and C++ Internals.\nCheck out the offers below.",
-  "fees": "",
-  "next_batch": "",
-  "mode": "",
-  "upcoming_batches": 0
+  "fees": "₹8,484",
+  "next_batch": "25 Jan 2027",
+  "mode": "online",
+  "upcoming_batches": 1
  },
  {
   "name": "Core Java",
@@ -269,10 +269,10 @@
   "duration": "80 hours",
   "url": "https://sunbeaminfo.in/courses/core-java",
   "summary": "The Core Java program is designed for students, fresher graduates and working professionals who are seeking to strengthen their Java programming expertise.\nThe course covers Java fundamentals from basics to advanced topics including object-",
-  "fees": "",
-  "next_batch": "",
-  "mode": "",
-  "upcoming_batches": 0
+  "fees": "₹8,900",
+  "next_batch": "22 Jan 2027",
+  "mode": "online",
+  "upcoming_batches": 1
  },
  {
   "name": "Data Structures and Algorithms",
@@ -280,10 +280,10 @@
   "duration": "60 hours",
   "url": "https://sunbeaminfo.in/courses/data-structures-and-algorithms",
   "summary": "A 60-hour DSA course using Java with live coding, covering linked lists, trees, graphs, sorting algorithms, and interview preparation.",
-  "fees": "",
-  "next_batch": "",
-  "mode": "",
-  "upcoming_batches": 0
+  "fees": "₹7,979",
+  "next_batch": "25 Jan 2027",
+  "mode": "offline",
+  "upcoming_batches": 1
  },
  {
   "name": "Enterprise System Design: From Foundation to Cracking Interviews",
@@ -324,10 +324,10 @@
   "duration": "50 hours",
   "url": "https://sunbeaminfo.in/courses/python-development",
   "summary": "A 50-hour Python Development course covering fundamentals to backend development and ML foundations, suitable for anyone with any programming background.",
-  "fees": "",
-  "next_batch": "",
-  "mode": "",
-  "upcoming_batches": 0
+  "fees": "₹9,100",
+  "next_batch": "22 Jan 2027",
+  "mode": "online",
+  "upcoming_batches": 1
  },
  {
   "name": "Spring Boot (Advanced Java)",
